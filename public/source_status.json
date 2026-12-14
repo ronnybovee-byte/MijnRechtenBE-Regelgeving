@@ -1,1 +1,118 @@
-{"schema": 1, "checkedAt": null, "sources": []}
+{
+  "schema": 1,
+  "checkedAt": "2026-12-14T17:34:34.680001+00:00",
+  "sources": [
+    {
+      "url": "https://economie.fgov.be/nl/themas/energie/sociale-energie/sociaal-tarief-voor-energie/veelgestelde-vragen-over-het",
+      "baseline": "56060b6e5633e4bde6aaf5a6dfa7f74334a3f63256a91f585130e8fb31d26779",
+      "pending": false,
+      "hash": "56060b6e5633e4bde6aaf5a6dfa7f74334a3f63256a91f585130e8fb31d26779",
+      "status": "baseline"
+    },
+    {
+      "url": "https://economie.fgov.be/nl/themas/online/telecommunicatie/sociaal-internetaanbod/veelgestelde-vragen-over-het",
+      "baseline": "4fecc9f42657b1692ff8e6571b7225bfec0753400bb5f6741471cc4abaabe97e",
+      "pending": false,
+      "hash": "4fecc9f42657b1692ff8e6571b7225bfec0753400bb5f6741471cc4abaabe97e",
+      "status": "baseline"
+    },
+    {
+      "url": "https://financien.belgium.be/nl/particulieren/belastingaangifte/tarieven-belastbaar-inkomen",
+      "baseline": "62b8de3c99b26a6b747cbaf7ada3d4069407047174044d5786359996ec0042ea",
+      "pending": false,
+      "hash": "62b8de3c99b26a6b747cbaf7ada3d4069407047174044d5786359996ec0042ea",
+      "status": "baseline"
+    },
+    {
+      "url": "https://financien.belgium.be/nl/particulieren/belastingvoordelen/pensioensparen",
+      "baseline": "3fd2bad3e82f1f4e955c311a50439ef8a173cc0f0a3562e8e13d4f536e5b1bdc",
+      "pending": false,
+      "hash": "3fd2bad3e82f1f4e955c311a50439ef8a173cc0f0a3562e8e13d4f536e5b1bdc",
+      "status": "baseline"
+    },
+    {
+      "url": "https://handicap.belgium.be/nl/erkenning-van-je-handicap/voorwaarden-voor-erkenning",
+      "baseline": "351b58b4d96941e7cb00db765dd98515c077b5833711351ea5d68d65ec91bf70",
+      "pending": false,
+      "hash": "351b58b4d96941e7cb00db765dd98515c077b5833711351ea5d68d65ec91bf70",
+      "status": "baseline"
+    },
+    {
+      "url": "https://handicap.belgium.be/nl/news-integratietegemoetkoming-een-groter-deel-van-het-vervangingsinkomen-wordt-niet-meegerekend",
+      "baseline": "1b9e228ec1c4a18f47a9a4ac23145e249145075cf0670f30ce37ee04c48b3273",
+      "pending": false,
+      "hash": "1b9e228ec1c4a18f47a9a4ac23145e249145075cf0670f30ce37ee04c48b3273",
+      "status": "baseline"
+    },
+    {
+      "url": "https://handicap.belgium.be/nl/tegemoetkomingen/inkomensvervangende-tegemoetkoming",
+      "baseline": "675acbc6e2e26f61b1a812f4bf3665df312b13f5867c939e641a5ea4f838242f",
+      "pending": false,
+      "hash": "675acbc6e2e26f61b1a812f4bf3665df312b13f5867c939e641a5ea4f838242f",
+      "status": "baseline"
+    },
+    {
+      "url": "https://handicap.belgium.be/nl/tegemoetkomingen/integratietegemoetkoming",
+      "baseline": "9e42590c61b0c9c409b50bba4e727eef31e756f5fb996d98ab9758b75cad0ced",
+      "pending": false,
+      "hash": "9e42590c61b0c9c409b50bba4e727eef31e756f5fb996d98ab9758b75cad0ced",
+      "status": "baseline"
+    },
+    {
+      "url": "https://hvw-capac.fgov.be/nl/ondersteuning/vrijstellingen/oudere-werklozen/aangepaste-beschikbaarheid-vanaf-60-jaar",
+      "baseline": "065a2d1b98ee27fb2fa6d8c27df32c597795fe42f669036711e9924d8151e9f0",
+      "pending": false,
+      "hash": "065a2d1b98ee27fb2fa6d8c27df32c597795fe42f669036711e9924d8151e9f0",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.riziv.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/financiele-toegankelijkheid/de-verhoogde-tegemoetkoming",
+      "baseline": "82669c0f7fed067d91a5733eb26685c148324338da8a13992e57a147d49bd12d",
+      "pending": false,
+      "hash": "82669c0f7fed067d91a5733eb26685c148324338da8a13992e57a147d49bd12d",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.riziv.fgov.be/nl/thema-s/verzorging-kosten-en-terugbetaling/financiele-toegankelijkheid/verhoogde-tegemoetkoming-grensbedragen-van-de-inkomsten",
+      "baseline": "379ab890339d568c6bbf5c026f812776e141d77ec12198195b01d393e89c6eee",
+      "pending": false,
+      "hash": "379ab890339d568c6bbf5c026f812776e141d77ec12198195b01d393e89c6eee",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.rva.be/bladzijde/ik-heb-werkloosheidsuitkeringen-genoten-voor-1-maart-2026.-worden-mijn-uitkeringen-beperkt-in-de-tijd",
+      "baseline": "77f8685d3bba93b035ee678ecd963b0059c4668e4596bb3d1cd488d7b165054f",
+      "pending": false,
+      "hash": "77f8685d3bba93b035ee678ecd963b0059c4668e4596bb3d1cd488d7b165054f",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.rva.be/bladzijde/ik-heb-werkloosheidsuitkeringen-gevraagd-na-28.02.2026.-worden-mijn-uitkeringen-beperkt-in-de-tijd",
+      "baseline": "4e3c215226a17c36a2d4c3f5214537575974018e46284a53580abd270585fa69",
+      "pending": false,
+      "hash": "4e3c215226a17c36a2d4c3f5214537575974018e46284a53580abd270585fa69",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.rva.be/hervorming-van-de-werkloosheidsreglementering",
+      "baseline": "fc822cfb3f129e3767d772e9310aede8f68b483980a9eabd8682fb0559fae4f1",
+      "pending": false,
+      "hash": "fc822cfb3f129e3767d772e9310aede8f68b483980a9eabd8682fb0559fae4f1",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.sfpd.fgov.be/nl/pensioenleeftijd/wanneer",
+      "baseline": "689b50b8e34bcca5c82471521fa2732f5d36053ea0f357d2ed8dccd39b5a3118",
+      "pending": false,
+      "hash": "689b50b8e34bcca5c82471521fa2732f5d36053ea0f357d2ed8dccd39b5a3118",
+      "status": "baseline"
+    },
+    {
+      "url": "https://www.vlaanderen.be/gezondheid-en-welzijn/gezondheid/zorgkassen-in-vlaanderen/zorgbudget-van-de-vlaamse-sociale-bescherming/zorgbudget-voor-zwaar-zorgbehoevenden-van-de-vlaamse-sociale-bescherming",
+      "baseline": null,
+      "pending": false,
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}
