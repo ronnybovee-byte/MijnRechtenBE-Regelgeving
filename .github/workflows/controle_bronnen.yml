@@ -1,7 +1,7 @@
 name: Controle officiële bronnen
 on:
   schedule:
-    - cron: '0 8 * * *'
+    - cron: '17 11 * * *'
   workflow_dispatch:
 permissions:
   contents: write
