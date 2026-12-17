@@ -7,6 +7,10 @@ SOURCES = {
  'pensioensparen': ['https://financien.belgium.be/nl/particulieren/belastingvoordelen/pensioensparen'],
  'woonbonus': ['https://www.vlaanderen.be/belastingvermindering-voor-de-enige-en-eigen-woning-woonbonus','https://codex.vlaanderen.be/Portals/Codex/documenten/1024826.html'],
  'vervangingsinkomsten': ['https://financien.belgium.be/nl/particulieren/belastingaangifte/belastbaar_inkomen/beroepsinkomen'],
+ 'wib147': ['https://wetwetwet.be/nl/wib92/a/147'],
+ 'wib151': ['https://wetwetwet.be/nl/wib92/a/151'],
+ 'wib152': ['https://wetwetwet.be/nl/wib92/a/152'],
+ 'hervorming2026': ['https://refli.be/nl/lex/2026005724'],
 }
 class Parser(HTMLParser):
     def __init__(self):
@@ -60,7 +64,7 @@ def check(prior,urls,now,fetcher=fetch):
 def main():
     p=Path('public/fiscale_bronstatus.json'); old=json.loads(p.read_text()) if p.exists() else {}
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
-    result={'schema':1,'monitorVersion':2,'checkedAt':now,'sources':{key:check(old.get('sources',{}).get(key,{}),urls,now) for key,urls in SOURCES.items()}}
+    result={'schema':1,'monitorVersion':3,'checkedAt':now,'sources':{key:check(old.get('sources',{}).get(key,{}),urls,now) for key,urls in SOURCES.items()}}
     tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); tmp.replace(p)
     for key,item in result['sources'].items(): print(key,item['status'],item.get('url'),item.get('error',''))
 if __name__=='__main__': main()
