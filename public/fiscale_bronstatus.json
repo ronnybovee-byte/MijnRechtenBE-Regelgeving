@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-17T12:05:07.640333+00:00",
+  "sources": {
+    "belasting": {
+      "url": "https://financien.belgium.be/nl/particulieren/belastingaangifte/tarieven-belastbaar-inkomen/tarieven",
+      "hash": "62b8de3c99b26a6b747cbaf7ada3d4069407047174044d5786359996ec0042ea",
+      "baselineHash": "62b8de3c99b26a6b747cbaf7ada3d4069407047174044d5786359996ec0042ea",
+      "status": "baseline",
+      "lastSuccess": "2026-12-17T12:05:07.640333+00:00"
+    },
+    "pensioensparen": {
+      "url": "https://financien.belgium.be/nl/particulieren/belastingvoordelen/pensioensparen",
+      "hash": "3fd2bad3e82f1f4e955c311a50439ef8a173cc0f0a3562e8e13d4f536e5b1bdc",
+      "baselineHash": "3fd2bad3e82f1f4e955c311a50439ef8a173cc0f0a3562e8e13d4f536e5b1bdc",
+      "status": "baseline",
+      "lastSuccess": "2026-12-17T12:05:07.640333+00:00"
+    },
+    "woonbonus": {
+      "url": "https://www.vlaanderen.be/woonbonus",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}
